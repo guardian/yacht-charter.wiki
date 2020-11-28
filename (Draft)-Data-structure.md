@@ -1,0 +1,35 @@
+# Data structure needed for Yacht Charter to render
+
+* chartId
+* data
+* template
+  * title
+  * subtitle
+  * footnote
+  * source
+  * dateFormat
+  * xAxisLabel
+  * yAxisLabel
+  * baseline
+  * periodDateFormat
+  * margin-left
+  * margin-top
+  * margin-bottom
+  * margin-right
+  * xAxisDateFormat
+  * tooltip
+  * timeInterval
+  * trendColours
+* labels
+  * x
+  * y
+  * text
+  * align
+  * y2
+* key
+  * key
+  * colour
+* options
+  * enableShowMore
+* periods
+* trendline
