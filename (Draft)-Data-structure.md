@@ -31,5 +31,8 @@
   * colour
 * options
   * enableShowMore
+  * colorLinearRange
+  * colorMax
+  * colorScheme
 * periods
 * trendline
