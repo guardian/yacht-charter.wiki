@@ -36,3 +36,10 @@
   * colorScheme
 * periods
 * trendline
+* dropdown
+  * data - property name
+  * display
+  * scale
+  * colours
+  * tooltip
+  * values
